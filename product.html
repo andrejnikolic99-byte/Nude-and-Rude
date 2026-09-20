@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> PdP | nude&rude</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="product.js" defer></script>
+  </head>
+
+  <body class="product-page-body">
+    <header class="header">
+      <div class="announcement-bar">
+        <div class="announcement-bar__content">
+          <div class="announcement-bar__ticker">
+            <div class="announcement-bar__track">
+              <ul
+                class="announcement-bar__list"
+                aria-label="Pogodnosti kupovine"
+              >
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/Truck.png"
+                alt=""
+              />
+
+              <span>Isporuka za 24–48h</span>
+            </li>
+
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/HandCoins.png"
+                alt=""
+              />
+
+              <span>Plaćanje pouzećem dostupno</span>
+            </li>
+
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/Package.png"
+                alt=""
+              />
+
+              <span>Besplatna dostava za porudžbine preko 4.000 RSD</span>
+            </li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="announcement-bar__language-slot"
+            id="desktop-language-slot"
+          >
+            <div class="language-selector">
+              <button
+                class="language-button"
+                id="language-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="language-menu"
+              >
+                <img
+                  class="language-button__flag"
+                  src="assets/icons/Serbia.png"
+                  alt=""
+                />
+
+                <span>SRB</span>
+
+                <span
+                  class="language-button__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <ul
+                class="language-menu"
+                id="language-menu"
+                aria-label="Izbor jezika"
+                hidden
+              >
+                <li class="language-menu__item">
+                  <button
+                    class="language-menu__option"
+                    type="button"
+                    data-language="en"
+                  >
+                    <img
+                      class="language-menu__flag"
+                      src="assets/icons/English.png"
+                      alt=""
+                    />
+
+                    <span>ENG</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-navigation" aria-label="Glavna navigacija">
+        <div class="main-navigation__content">
+          <button
+            class="mobile-menu-button"
+            id="mobile-menu-button"
+            type="button"
+            aria-label="Otvori glavni meni"
+            aria-expanded="false"
+            aria-controls="main-navigation-menu"
+          >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <a
+            class="main-navigation__logo"
+            href="index.html"
+            aria-label="Početna stranica"
+          >
+            nude&amp;rude
+          </a>
+
+          <ul class="main-navigation__menu" id="main-navigation-menu">
+            <li class="main-navigation__item">
+              <button
+                class="main-navigation__link"
+                id="shop-button"
+                type="button"
+                data-navigation-dropdown
+                aria-expanded="false"
+                aria-controls="shop-menu"
+              >
+                <span>Shop</span>
+                <span
+                  class="main-navigation__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <div
+                class="shop-mega-menu"
+                id="shop-menu"
+                aria-label="Shop kategorije"
+                hidden
+                >
+                <div class="shop-mega-menu__content">
+                  <section class="shop-mega-menu__column shop-mega-menu__column--products">
+                    <h2 class="shop-mega-menu__title">Tip proizvoda</h2>
+
+                    <div class="shop-menu-products__grid">
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Samopotamnjivanje">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Samopotamnjivanje</span>
+                          <span class="shop-menu-product__description">Pene, vodice i kapi za ravnomernu preplanulost</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-2.png" alt="Setovi">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Setovi</span>
+                          <span class="shop-menu-product__description">Kompletna nega po povoljnijoj ceni</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-3.png" alt="Glow i nega kože">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Glow i nega kože</span>
+                          <span class="shop-menu-product__description">Za hidrataciju kože i prirodan sjaj</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Travel Sizes">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Travel Sizes</span>
+                          <span class="shop-menu-product__description">Mini pakovanja za put</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Aksesoari">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Aksesoari</span>
+                          <span class="shop-menu-product__description">Rukavice i četke za savršenu primenu</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Bestselleri">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Bestselleri</span>
+                          <span class="shop-menu-product__description">Naši najprodavaniji proizvodi</span>
+                        </span>
+                      </a>
+                    </div>
+                  </section>
+
+                  <section class="shop-mega-menu__column">
+      <h2 class="shop-mega-menu__title">Nijansa</h2>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Light Medium nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Light/Medium</span>
+          <span class="shop-menu-product__description">Svetlija, svakodnevna preplanulost</span>
+        </span>
+      </a>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-3.png" alt="Dark nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Dark</span>
+          <span class="shop-menu-product__description">Izražena, duboka boja</span>
+        </span>
+      </a>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Ultra Dark nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Ultra Dark</span>
+          <span class="shop-menu-product__description">Maksimalan intenzitet za posebne prilike</span>
+        </span>
+      </a>
+                  </section>
+
+                  <a class="shop-mega-menu__promo" href="#nude-shy">
+                    <img
+                      class="shop-mega-menu__promo-image"
+                      src="assets/images/page5-1.png"
+                      alt="Nude and Shy kolekcija"
+                    >
+
+                    <span class="shop-mega-menu__promo-overlay">
+                      <span class="shop-mega-menu__promo-label">Novo</span>
+
+                      <span class="shop-mega-menu__promo-title">nude&amp;SHY™</span>
+
+                      <span class="shop-mega-menu__promo-description">
+                        SPF nega i beachwear iz kolaboracije sa the shyuz — za leto u kom biraš kad ćeš da zablistaš.
+                      </span>
+
+                      <span class="shop-mega-menu__promo-arrow" aria-hidden="true">↗</span>
+                    </span>
+                  </a>
+
+                  <a class="shop-mega-menu__all-products" href="shop.html">
+                    Pogledaj sve proizvode ↗
+                  </a>
+                </div>
+</div>
+</li>                
+            <li class="main-navigation__item">
+              <a class="main-navigation__link" href="#">Nude &amp; Shy</a>
+            </li>
+
+            <li class="main-navigation__item">
+              <a class="main-navigation__link" href="#">Bestselleri</a>
+            </li>
+
+            <li class="main-navigation__item">
+              <button
+                class="main-navigation__link"
+                id="about-button"
+                type="button"
+                data-navigation-dropdown
+                aria-expanded="false"
+                aria-controls="about-menu"
+              >
+                <span>O nama</span>
+                <span
+                  class="main-navigation__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <ul
+                class="navigation-dropdown"
+                id="about-menu"
+                aria-label="Informacije o nama"
+                hidden
+              >
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Način upotrebe</a></li>
+                <li><a href="#">Najčešća pitanja</a></li>
+                <li><a href="#">Plaćanje i isporuka</a></li>
+                <li><a href="#">Kontakt</a></li>
+              </ul>
+            </li>
+
+            <li
+              class="mobile-language-slot"
+              id="mobile-language-slot"
+            ></li>
+          </ul>
+
+          <div class="main-navigation__actions">
+            <a class="all-products-button" href="#">Svi proizvodi</a>
+
+            <button
+              class="navigation-icon-button"
+              id="search-button"
+              type="button"
+              aria-label="Otvori pretragu"
+              aria-expanded="true"
+              aria-controls="search-panel"
+            >
+              <img src="assets/icons/Search.png" alt="" />
+            </button>
+
+            <a
+              class="navigation-icon-button account-button"
+              href="#"
+              aria-label="Korisnički nalog"
+            >
+              <img src="assets/icons/Account.png" alt="" />
+            </a>
+
+            <button
+              class="navigation-icon-button cart-button"
+              type="button"
+              aria-label="Otvori korpu"
+            >
+              <img src="assets/icons/Cart.png" alt="" />
+
+              <span
+                class="cart-button__count"
+                id="cart-count"
+                aria-live="polite"
+              >
+                0
+              </span>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <div
+        class="search-panel"
+        id="search-panel"
+      >
+        <div class="search-panel__content">
+          <form class="search-form" role="search">
+            <img
+              class="search-form__icon"
+              src="assets/icons/Search.png"
+              alt=""
+            />
+
+            <label class="sr-only" for="site-search">
+              Pretraži proizvode
+            </label>
+
+            <input
+              class="search-form__input"
+              id="site-search"
+              name="search"
+              type="search"
+              placeholder="Pretraži"
+            />
+          </form>
+
+          <button
+            class="search-panel__close"
+            id="search-close-button"
+            type="button"
+            aria-label="Zatvori pretragu"
+          ></button>
+
+          <section
+            class="search-results-section"
+            id="search-results-section"
+            aria-labelledby="search-results-title"
+            hidden
+          >
+            <div class="search-results-section__content">
+              <aside class="search-results-section__sidebar">
+                <section class="search-result-group">
+                  <h2 class="search-result-group__title">Stranice</h2>
+
+                  <ul class="search-result-group__list">
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 1
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 2
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 3
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+
+                <section class="search-result-group">
+                  <h2 class="search-result-group__title">Blogovi</h2>
+
+                  <ul class="search-result-group__list">
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 1
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 2
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 3
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+              </aside>
+
+              <section class="search-products" aria-labelledby="search-results-title">
+                <div class="search-products__header">
+                  <h2 class="search-products__title" id="search-results-title">
+                    Proizvodi
+                  </h2>
+
+                  <a class="search-products__all-link" href="#">
+                    Vidi sve rezultate
+                  </a>
+                </div>
+
+                <div
+                  class="search-products__grid"
+                  id="search-products-grid"
+                  aria-live="polite"
+                ></div>
+              </section>
+            </div>
+          </section>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-page">
+        <div class="product-page__content">
+          <nav class="product-breadcrumbs" aria-label="Putanja stranice">
+            <a href="index.html">Početna</a>
+            <span>/</span>
+            <a href="product.html">Samopotamnjivanje</a>
+            <span>/</span>
+            <span>Self Tanning Mousse - Light/Medium</span>
+          </nav>
+
+          <div class="product-page__layout">
+            <section class="product-gallery" aria-label="Galerija proizvoda">
+              <div class="product-gallery__main">
+                <img
+                  class="product-gallery__main-image"
+                  id="product-gallery-main-image"
+                  src="assets/images/Produkt-1.png"
+                  alt="Self Tanning Mousse - Light Medium"
+                >
+              </div>
+
+<div class="product-gallery__thumbnails">
+  <button
+    class="product-gallery__thumbnail product-gallery__thumbnail--active"
+    type="button"
+    data-gallery-image="assets/images/Produkt-2.png"
+    data-gallery-alt="Self Tanning Mousse - glavna slika"
+  >
+    <img src="assets/images/Produkt-2.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-3.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-3.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-4.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-4.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-1.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-1.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-2.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-2.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-3.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-3.png" alt="">
+  </button>
+
+  <button
+    class="product-gallery__thumbnail"
+    type="button"
+    data-gallery-image="assets/images/Produkt-4.png"
+    data-gallery-alt="Self Tanning Mousse - detalj"
+  >
+    <img src="assets/images/Produkt-4.png" alt="">
+  </button>
+</div>
+
+            </section>
+
+            <div class="product-page__info">
+              <!-- Desnu stranu sa naslovom, cenom i dugmetom dodajemo sledeće. -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

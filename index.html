@@ -1,0 +1,1652 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nude & Rude website" />
+
+    <title>Nude & Rude</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="announcement-bar">
+        <div class="announcement-bar__content">
+          <div class="announcement-bar__ticker">
+            <div class="announcement-bar__track">
+              <ul
+                class="announcement-bar__list"
+                aria-label="Pogodnosti kupovine"
+              >
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/Truck.png"
+                alt=""
+              />
+
+              <span>Isporuka za 24–48h</span>
+            </li>
+
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/HandCoins.png"
+                alt=""
+              />
+
+              <span>Plaćanje pouzećem dostupno</span>
+            </li>
+
+            <li class="announcement-bar__item">
+              <img
+                class="announcement-bar__icon"
+                src="assets/icons/Package.png"
+                alt=""
+              />
+
+              <span>Besplatna dostava za porudžbine preko 4.000 RSD</span>
+            </li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="announcement-bar__language-slot"
+            id="desktop-language-slot"
+          >
+            <div class="language-selector">
+              <button
+                class="language-button"
+                id="language-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="language-menu"
+              >
+                <img
+                  class="language-button__flag"
+                  src="assets/icons/Serbia.png"
+                  alt=""
+                />
+
+                <span>SRB</span>
+
+                <span
+                  class="language-button__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <ul
+                class="language-menu"
+                id="language-menu"
+                aria-label="Izbor jezika"
+                hidden
+              >
+                <li class="language-menu__item">
+                  <button
+                    class="language-menu__option"
+                    type="button"
+                    data-language="en"
+                  >
+                    <img
+                      class="language-menu__flag"
+                      src="assets/icons/English.png"
+                      alt=""
+                    />
+
+                    <span>ENG</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-navigation" aria-label="Glavna navigacija">
+        <div class="main-navigation__content">
+          <button
+            class="mobile-menu-button"
+            id="mobile-menu-button"
+            type="button"
+            aria-label="Otvori glavni meni"
+            aria-expanded="false"
+            aria-controls="main-navigation-menu"
+          >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <a
+            class="main-navigation__logo"
+            href="#"
+            aria-label="Početna stranica"
+          >
+            nude&amp;rude
+          </a>
+
+          <ul class="main-navigation__menu" id="main-navigation-menu">
+            <li class="main-navigation__item">
+              <button
+                class="main-navigation__link"
+                id="shop-button"
+                type="button"
+                data-navigation-dropdown
+                aria-expanded="false"
+                aria-controls="shop-menu"
+              >
+                <span>Shop</span>
+                <span
+                  class="main-navigation__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <div
+                class="shop-mega-menu"
+                id="shop-menu"
+                aria-label="Shop kategorije"
+                hidden
+                >
+                <div class="shop-mega-menu__content">
+                  <section class="shop-mega-menu__column shop-mega-menu__column--products">
+                    <h2 class="shop-mega-menu__title">Tip proizvoda</h2>
+
+                    <div class="shop-menu-products__grid">
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Samopotamnjivanje">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Samopotamnjivanje</span>
+                          <span class="shop-menu-product__description">Pene, vodice i kapi za ravnomernu preplanulost</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-2.png" alt="Setovi">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Setovi</span>
+                          <span class="shop-menu-product__description">Kompletna nega po povoljnijoj ceni</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-3.png" alt="Glow i nega kože">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Glow i nega kože</span>
+                          <span class="shop-menu-product__description">Za hidrataciju kože i prirodan sjaj</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Travel Sizes">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Travel Sizes</span>
+                          <span class="shop-menu-product__description">Mini pakovanja za put</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Aksesoari">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Aksesoari</span>
+                          <span class="shop-menu-product__description">Rukavice i četke za savršenu primenu</span>
+                        </span>
+                      </a>
+
+                      <a class="shop-menu-product" href="product.html">
+                        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Bestselleri">
+                        <span class="shop-menu-product__content">
+                          <span class="shop-menu-product__name">Bestselleri</span>
+                          <span class="shop-menu-product__description">Naši najprodavaniji proizvodi</span>
+                        </span>
+                      </a>
+                    </div>
+                  </section>
+
+                  <section class="shop-mega-menu__column">
+      <h2 class="shop-mega-menu__title">Nijansa</h2>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-1.png" alt="Light Medium nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Light/Medium</span>
+          <span class="shop-menu-product__description">Svetlija, svakodnevna preplanulost</span>
+        </span>
+      </a>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-3.png" alt="Dark nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Dark</span>
+          <span class="shop-menu-product__description">Izražena, duboka boja</span>
+        </span>
+      </a>
+
+      <a class="shop-menu-product" href="product.html">
+        <img class="shop-menu-product__image" src="assets/images/Produkt-4.png" alt="Ultra Dark nijansa">
+        <span class="shop-menu-product__content">
+          <span class="shop-menu-product__name">Ultra Dark</span>
+          <span class="shop-menu-product__description">Maksimalan intenzitet za posebne prilike</span>
+        </span>
+      </a>
+                  </section>
+
+                  <a class="shop-mega-menu__promo" href="#nude-shy">
+                    <img
+                      class="shop-mega-menu__promo-image"
+                      src="assets/images/page5-1.png"
+                      alt="Nude and Shy kolekcija"
+                    >
+
+                    <span class="shop-mega-menu__promo-overlay">
+                      <span class="shop-mega-menu__promo-label">Novo</span>
+
+                      <span class="shop-mega-menu__promo-title">nude&amp;SHY™</span>
+
+                      <span class="shop-mega-menu__promo-description">
+                        SPF nega i beachwear iz kolaboracije sa the shyuz — za leto u kom biraš kad ćeš da zablistaš.
+                      </span>
+
+                      <span class="shop-mega-menu__promo-arrow" aria-hidden="true">↗</span>
+                    </span>
+                  </a>
+
+                  <a class="shop-mega-menu__all-products" href="shop.html">
+                    Pogledaj sve proizvode ↗
+                  </a>
+                </div>
+</div>
+</li>                
+            <li class="main-navigation__item">
+              <a class="main-navigation__link" href="#">Nude &amp; Shy</a>
+            </li>
+
+            <li class="main-navigation__item">
+              <a class="main-navigation__link" href="#">Bestselleri</a>
+            </li>
+
+            <li class="main-navigation__item">
+              <button
+                class="main-navigation__link"
+                id="about-button"
+                type="button"
+                data-navigation-dropdown
+                aria-expanded="false"
+                aria-controls="about-menu"
+              >
+                <span>O nama</span>
+                <span
+                  class="main-navigation__arrow"
+                  aria-hidden="true"
+                ></span>
+              </button>
+
+              <ul
+                class="navigation-dropdown"
+                id="about-menu"
+                aria-label="Informacije o nama"
+                hidden
+              >
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Način upotrebe</a></li>
+                <li><a href="#">Najčešća pitanja</a></li>
+                <li><a href="#">Plaćanje i isporuka</a></li>
+                <li><a href="#">Kontakt</a></li>
+              </ul>
+            </li>
+
+            <li
+              class="mobile-language-slot"
+              id="mobile-language-slot"
+            ></li>
+          </ul>
+
+          <div class="main-navigation__actions">
+            <a class="all-products-button" href="#">Svi proizvodi</a>
+
+            <button
+              class="navigation-icon-button"
+              id="search-button"
+              type="button"
+              aria-label="Otvori pretragu"
+              aria-expanded="true"
+              aria-controls="search-panel"
+            >
+              <img src="assets/icons/Search.png" alt="" />
+            </button>
+
+            <a
+              class="navigation-icon-button account-button"
+              href="#"
+              aria-label="Korisnički nalog"
+            >
+              <img src="assets/icons/Account.png" alt="" />
+            </a>
+
+            <button
+              class="navigation-icon-button cart-button"
+              type="button"
+              aria-label="Otvori korpu"
+            >
+              <img src="assets/icons/Cart.png" alt="" />
+
+              <span
+                class="cart-button__count"
+                id="cart-count"
+                aria-live="polite"
+              >
+                0
+              </span>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <div
+        class="search-panel"
+        id="search-panel"
+      >
+        <div class="search-panel__content">
+          <form class="search-form" role="search">
+            <img
+              class="search-form__icon"
+              src="assets/icons/Search.png"
+              alt=""
+            />
+
+            <label class="sr-only" for="site-search">
+              Pretraži proizvode
+            </label>
+
+            <input
+              class="search-form__input"
+              id="site-search"
+              name="search"
+              type="search"
+              placeholder="Pretraži"
+            />
+          </form>
+
+          <button
+            class="search-panel__close"
+            id="search-close-button"
+            type="button"
+            aria-label="Zatvori pretragu"
+          ></button>
+
+          <section
+            class="search-results-section"
+            id="search-results-section"
+            aria-labelledby="search-results-title"
+            hidden
+          >
+            <div class="search-results-section__content">
+              <aside class="search-results-section__sidebar">
+                <section class="search-result-group">
+                  <h2 class="search-result-group__title">Stranice</h2>
+
+                  <ul class="search-result-group__list">
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 1
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 2
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime page-a 3
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+
+                <section class="search-result-group">
+                  <h2 class="search-result-group__title">Blogovi</h2>
+
+                  <ul class="search-result-group__list">
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 1
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 2
+                      </a>
+                    </li>
+
+                    <li class="search-result-group__item">
+                      <a class="search-result-group__link" href="#">
+                        Ovde ide ime blog-a 3
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+              </aside>
+
+              <section class="search-products" aria-labelledby="search-results-title">
+                <div class="search-products__header">
+                  <h2 class="search-products__title" id="search-results-title">
+                    Proizvodi
+                  </h2>
+
+                  <a class="search-products__all-link" href="#">
+                    Vidi sve rezultate
+                  </a>
+                </div>
+
+                <div
+                  class="search-products__grid"
+                  id="search-products-grid"
+                  aria-live="polite"
+                ></div>
+              </section>
+            </div>
+          </section>
+        </div>
+      </div>
+    </header>
+
+    <button
+      class="shop-menu-backdrop"
+      id="shop-menu-backdrop"
+      type="button"
+      aria-label="Zatvori Shop meni"
+      hidden
+    ></button>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <div class="hero__copy">
+            <div class="hero__rating">
+              <span class="hero__stars" aria-label="Ocena 5 od 5">
+                <a>★★★★★</a>
+              </span>
+
+              <span class="hero__customers">
+                10 000+ zadovoljnih korisnica
+              </span>
+            </div>
+
+            <h1 class="hero__title" id="hero-title">
+              Pokaži svoju<br />tamnu stranu.
+            </h1>
+
+            <p class="hero__description">
+              Ravnomerna, prirodna preplanulost za par sati – bez
+              narandžastih tonova, bez mrlja, bez sunca. Sastojci koje
+              tvoja koža voli.
+            </p>
+
+            <ul class="hero__benefits" aria-label="Prednosti proizvoda">
+              <li class="hero__benefit">Rezultat za nekoliko sati</li>
+              <li class="hero__benefit">Prirodan glow</li>
+              <li class="hero__benefit">Za lice i telo</li>
+            </ul>
+
+            <a class="hero__button" href="#bestselleri">
+              Otkrij bestsellere
+            </a>
+
+            <div class="hero__trust">
+              <div class="hero__trust-item">
+                <img src="assets/icons/Truck.png" alt="" />
+                <span>Brza dostava</span>
+              </div>
+
+              <div class="hero__trust-item">
+                <img src="assets/icons/HandCoins.png" alt="" />
+                <span>Sigurno plaćanje</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <img
+              class="hero__image"
+              src="assets/images/Hero Image.png"
+              alt="Žena drži Nude and Rude proizvod za samopotamnjivanje"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="product-announcement" aria-label="Pogodnosti kupovine">
+        <div class="product-announcement__ticker">
+          <div class="product-announcement__track">
+            <div class="product-announcement__content">
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Plant.png"
+                  alt=""
+                />
+
+                <span>Prirodni sastojci</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Rabbit.png"
+                  alt=""
+                />
+
+                <span>Cruelty-free</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Package.png"
+                  alt=""
+                />
+
+                <span>Besplatna dostava za porudžbine preko 4.000 RSD</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/HandCoins.png"
+                  alt=""
+                />
+
+                <span>Plaćanje pouzećem</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products-section" id="bestselleri">
+        <div class="products-section__content">
+          <header class="products-section__header">
+            <h2 class="products-section__title">
+              Najtraženiji proizvodi za prirodan ten
+            </h2>
+
+            <p class="products-section__description">
+              Od pripreme kože do funkcionalnog glow-a, izaberi proizvod koji
+              najbolje odgovara tvojoj rutini.
+            </p>
+          </header>
+
+          <div
+            class="products-section__grid"
+            id="products-carousel-track"
+          >
+              <article class="product-card">
+                <a class="product-card__image-link" href="#">
+                  <img
+                    class="product-card__image"
+                    src="assets/images/Produkt-1.png"
+                    alt="Self Tanning Mousse"
+                  />
+
+                  <img
+                    class="product-card__image product-card__image--hover"
+                    src="assets/images/produkt-1-hover.png"
+                    alt=""
+                  />
+
+                  <span class="product-card__badge">Akcija</span>
+                </a>
+
+                <p class="product-card__rating">
+                  <span class="product-card__stars">★★★★★</span>
+
+                  <span class="product-card__reviews">
+                    4.5/5.0 (135 ocena)
+                  </span>
+                </p>
+
+                <h3 class="product-card__title">Self Tanning Mousse</h3>
+
+                <div class="product-card__prices">
+                  <span class="product-card__price">2 699 RSD</span>
+
+                  <del class="product-card__old-price">3 299 RSD</del>
+                </div>
+
+                <button
+                  class="product-card__button"
+                  type="button"
+                  data-add-to-cart
+                >
+                  Dodaj u korpu
+                </button>
+              </article>
+
+              <article class="product-card">
+                <a class="product-card__image-link" href="#">
+                  <img
+                    class="product-card__image"
+                    src="assets/images/Produkt-2.png"
+                    alt="Tanning Essentials Set"
+                  />
+
+                  <img
+                    class="product-card__image product-card__image--hover"
+                    src="assets/images/produkt-1-hover.png"
+                    alt=""
+                  />
+                </a>
+
+                <p class="product-card__rating">
+                  <span class="product-card__stars">★★★★★</span>
+
+                  <span class="product-card__reviews">
+                    4.5/5.0 (135 ocena)
+                  </span>
+                </p>
+
+                <h3 class="product-card__title">Tanning Essentials Set</h3>
+
+                <div class="product-card__prices">
+                  <span class="product-card__price">6 999 RSD</span>
+                </div>
+
+                <button
+                  class="product-card__button"
+                  type="button"
+                  data-add-to-cart
+                >
+                  Dodaj u korpu
+                </button>
+              </article>
+
+              <article class="product-card">
+                <a class="product-card__image-link" href="#">
+                  <img
+                    class="product-card__image"
+                    src="assets/images/Produkt-3.png"
+                    alt="Face Tan Water"
+                  />
+
+                  <img
+                    class="product-card__image product-card__image--hover"
+                    src="assets/images/produkt-1-hover.png"
+                    alt=""
+                  />
+                </a>
+
+                <p class="product-card__rating">
+                  <span class="product-card__stars">★★★★★</span>
+
+                  <span class="product-card__reviews">
+                    4.5/5.0 (135 ocena)
+                  </span>
+                </p>
+
+                <h3 class="product-card__title">Face Tan Water</h3>
+
+                <div class="product-card__prices">
+                  <span class="product-card__price">2 699 RSD</span>
+                </div>
+
+                <button
+                  class="product-card__button"
+                  type="button"
+                  data-add-to-cart
+                >
+                  Dodaj u korpu
+                </button>
+              </article>
+
+              <article class="product-card">
+                <a class="product-card__image-link" href="#">
+                  <img
+                    class="product-card__image"
+                    src="assets/images/Produkt-4.png"
+                    alt="Tanning Essentials Set"
+                  />
+
+                  <img
+                    class="product-card__image product-card__image--hover"
+                    src="assets/images/produkt-1-hover.png"
+                    alt=""
+                  />
+                </a>
+
+                <p class="product-card__rating">
+                  <span class="product-card__stars">★★★★★</span>
+
+                  <span class="product-card__reviews">
+                    4.5/5.0 (135 ocena)
+                  </span>
+                </p>
+
+                <h3 class="product-card__title">Tanning Essentials Set</h3>
+
+                <div class="product-card__prices">
+                  <span class="product-card__price">6 999 RSD</span>
+                </div>
+
+                <button
+                  class="product-card__button"
+                  type="button"
+                  data-add-to-cart
+                >
+                  Dodaj u korpu
+                </button>
+              </article>
+
+            </div>
+
+            <div class="products-section__controls">
+              <div class="products-section__dots" aria-label="Stranice proizvoda">
+                <button
+                  class="products-section__dot products-section__dot--active"
+                  type="button"
+                  aria-label="Prikaži proizvode od prve stranice"
+                  data-carousel-page="0"
+                ></button>
+
+                <button
+                  class="products-section__dot"
+                  type="button"
+                  aria-label="Prikaži proizvode od druge stranice"
+                  data-carousel-page="1"
+                ></button>
+
+                <button
+                  class="products-section__dot"
+                  type="button"
+                  aria-label="Prikaži proizvode od treće stranice"
+                  data-carousel-page="2"
+                ></button>
+
+                <button
+                  class="products-section__dot"
+                  type="button"
+                  aria-label="Prikaži proizvode od četvrte stranice"
+                  data-carousel-page="3"
+                ></button>
+              </div>
+
+              <div class="products-section__arrows">
+                <button
+                  class="products-section__arrow"
+                  type="button"
+                  aria-label="Prethodni proizvod"
+                  data-carousel-direction="previous"
+                >
+                  ←
+                </button>
+
+                <button
+                  class="products-section__arrow"
+                  type="button"
+                  aria-label="Sledeći proizvod"
+                  data-carousel-direction="next"
+                >
+                  →
+                </button>
+              </div>
+            </div>
+        </div>
+      </section>
+
+      <section class="all-products-cta" aria-label="Pregled svih proizvoda">
+        <button
+          class="all-products-cta__button"
+          id="all-products-search-button"
+          type="button"
+        >
+          Pogledaj sve proizvode
+        </button>
+      </section>
+
+      <section class="stats-announcement" aria-label="Rezultati Nude and Rude">
+        <div class="stats-announcement__content">
+          <div class="stats-announcement__item">
+            <p class="stats-announcement__value">10 000+</p>
+            <p class="stats-announcement__label">zadovoljnih korisnica</p>
+          </div>
+
+          <div class="stats-announcement__item">
+            <p class="stats-announcement__value">800+</p>
+            <p class="stats-announcement__label">verifikovanih recenzija</p>
+          </div>
+
+          <div class="stats-announcement__item">
+            <p class="stats-announcement__value">4.9/5</p>
+            <p class="stats-announcement__label">prosečna ocena</p>
+          </div>
+
+          <div class="stats-announcement__item">
+            <p class="stats-announcement__value">24h</p>
+            <p class="stats-announcement__label">vreme isporuke</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="choice-section" aria-labelledby="choice-section-title">
+        <div class="choice-section__content">
+          <header class="choice-section__header">
+            <p class="choice-section__eyebrow">Zašto Nude&amp;Rude</p>
+
+            <h2 class="choice-section__title" id="choice-section-title">
+              Napravi pravi izbor
+            </h2>
+          </header>
+
+          <div class="choice-section__grid">
+            <article class="choice-card">
+              <span class="choice-card__marker" aria-hidden="true"></span>
+
+              <h3 class="choice-card__title">
+                Ravnomerna preplanulost,<br />bez pruga
+              </h3>
+
+              <p class="choice-card__description">
+                Indikator boje u peni ti tačno pokazuje gde si<br />
+                nanela proizvod – nema šanse da propustiš<br />
+                deo tela ili napraviš mrlje.
+              </p>
+            </article>
+
+            <article class="choice-card">
+              <span class="choice-card__marker" aria-hidden="true"></span>
+
+              <h3 class="choice-card__title">
+                Sastojci koje tvoja koža voli
+              </h3>
+
+              <p class="choice-card__description">
+                Kokosova voda i prirodni DHA nežno neguju<br />
+                kožu dok grade duboku, dugotrajnu<br />
+                preplanulost – bez agresivnih sastojaka.
+              </p>
+            </article>
+
+            <article class="choice-card">
+              <span class="choice-card__marker" aria-hidden="true"></span>
+
+              <h3 class="choice-card__title">
+                Prirodna nijansa, bez<br />narandžastih tonova
+              </h3>
+
+              <p class="choice-card__description">
+                Nema neprijatnih narandžastih odsjaja niti<br />
+                neravnomernog skidanja boje – samo<br />
+                izgled kao da si se vratila sa letovanja.
+              </p>
+            </article>
+
+            <article class="choice-card">
+              <span class="choice-card__marker" aria-hidden="true"></span>
+
+              <h3 class="choice-card__title">
+                Suvo za 60 sekundi, bez<br />lepljenja i mrlja na odeći
+              </h3>
+
+              <p class="choice-card__description">
+                Brzo se upija i ne prenosi se na garderobu ili<br />
+                posteljinu – obučeš se odmah nakon<br />
+                nanošenja.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-to-section" aria-label="Kako se koristi">
+        <div class="how-to-section__content">
+          <div class="how-to-section__media">
+            <img
+            class="how-to-section__image"
+            src="assets/images/Frame 1618871648.png"
+            alt="Pena za samopotamljivanje"
+            />
+          </div>
+
+          <div class="how-to-section__details">
+            <p class="how-to-section__eyebrow">
+              Kako se koristi?
+            </p>
+
+            <h2 class="how-to-section__title" id="how-to-title">
+              Savrsena preplanulost<br>
+              u 4 koraka
+            </h2>
+
+            <div class="how-to-section__mobile-media">
+              <img
+                src="assets/images/Frame 1618871648.png"
+                alt="Pena za samopotamljivanje"
+              >
+            </div>
+
+            <ol class="how-to-section__steps">
+              <li>
+                <h3 class="how-to-section__step-title"> Piling </h3>
+
+              <p class="how-to-section__step-description">
+      Pripremi kožu za ravnomerno nanošenje.
+    </p>
+  </li>
+
+  <li>
+    <h3 class="how-to-section__step-title">
+      Nanesi rukavicom
+    </h3>
+
+    <p class="how-to-section__step-description">
+      U krugovima, od stopala ka gore.
+    </p>
+  </li>
+
+  <li>
+    <h3 class="how-to-section__step-title">
+      Sačekaj da razvije boju
+    </h3>
+
+    <p class="how-to-section__step-description">
+      Od 1 do 8 sati, po želji.
+    </p>
+  </li>
+
+  <li>
+    <h3 class="how-to-section__step-title">
+      Isperi i uživaj
+    </h3>
+
+    <p class="how-to-section__step-description">
+      Nega bez narandžastih tonova.
+    </p>
+    </li>
+  </ol>
+
+  <a class="how-to-section__button" href="bestselleri">
+    Otkrij penu za samopotamljivanje
+  </a>
+            </div>
+        </div>
+      </section>
+
+      <section class="page-five-section" aria-labelledby="page-five-title">
+        <div class="page-five-section__content">
+          <p class="page-five-section__eyebrow">Zašto Nude&amp;Rude</p>
+
+          <h2 class="page-five-section__title" id="page-five-title">
+            Napravi pravi izbor
+          </h2>
+
+          <div class="page-five-section__grid" id="page-five-carousel">
+            <div class="page-five-carousel__page page-five-carousel__page--active">
+  <article class="page-five-card page-five-card--wide">
+    <img
+      class="page-five-card__image"
+      src="assets/images/page5-1.png"
+      alt="Nude and Shy kolekcija pored mora"
+    />
+
+    <div class="page-five-card__overlay">
+      <p class="page-five-card__label">Novo</p>
+
+      <h3 class="page-five-card__title">
+        nude&amp;SHY™
+      </h3>
+
+      <p class="page-five-card__description">
+        SPF nega i beachwear iz kolaboracije sa the shyuz — za leto u kom biraš kad ćeš da zablistaš, a kad ostaneš diskretna.
+      </p>
+    </div>
+  </article>
+
+  <article class="page-five-card page-five-card--light">
+    <img
+      class="page-five-card__image"
+      src="assets/images/page5-2.png"
+      alt="Nude and Rude proizvod za samopotamnjivanje"
+    />
+  </article>
+
+  <article class="page-five-card page-five-card--light">
+    <img
+      class="page-five-card__image"
+      src="assets/images/page5-3.png"
+      alt="Nude and Rude proizvod za negu kože"
+    />
+  </article>
+
+            </div>
+
+            <div class="page-five-carousel__page">
+
+  <article class="page-five-card page-five-card--light">
+    <img
+      class="page-five-card__image"
+      src="assets/images/Page5-4.png"
+      alt="Nude and Rude aksesoar za nanošenje proizvoda"
+    />
+  </article>
+
+  <article class="page-five-card page-five-card--wide">
+    <img
+      class="page-five-card__image"
+      src="assets/images/page5-5.png"
+      alt="Nude and Rude set proizvoda"
+    />
+
+    <div class="page-five-card__overlay">
+      <p class="page-five-card__label">Akcija</p>
+
+      <h3 class="page-five-card__title">Setovi</h3>
+
+      <p class="page-five-card__description">
+        Kompletna nega po povoljnoj ceni
+      </p>
+    </div>
+  </article>
+
+  <article class="page-five-card page-five-card--light">
+    <img
+      class="page-five-card__image"
+      src="assets/images/page5-6.png"
+      alt="Nude and Rude travel pakovanje"
+    />
+  </article>
+            </div>
+</div>
+
+          <div class="page-five-carousel__controls">
+            <div class="page-five-carousel__dots" aria-label="Stranice kolekcije">
+              <button
+                class="page-five-carousel__dot page-five-carousel__dot--active"
+                type="button"
+                aria-label="Prikaži prvu stranu"
+                data-page-five-page="0"
+              ></button>
+              <button
+                class="page-five-carousel__dot"
+                type="button"
+                aria-label="Prikaži drugu stranu"
+                data-page-five-page="1"
+              ></button>
+            </div>
+
+            <div class="page-five-carousel__arrows">
+              <button
+                class="page-five-carousel__arrow"
+                type="button"
+                aria-label="Prethodna strana"
+                data-page-five-direction="previous"
+              >
+                ←
+              </button>
+              <button
+                class="page-five-carousel__arrow"
+                type="button"
+                aria-label="Sledeća strana"
+                data-page-five-direction="next"
+              >
+                →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews-section" aria-labelledby="reviews-title">
+        <div class="reviews-section__content">
+          <div class="reviews-section__heading">
+            <p class="reviews-section__rating">
+              <span class="reviews-section__stars" aria-hidden="true">★★★★★</span>
+              <span>10 000+ zadovoljnih korisnica</span>
+            </p>
+
+            <h2 class="reviews-section__title" id="reviews-title">
+              Hiljade korisnica već biraju svoj nude&amp;rude glow
+            </h2>
+
+            <p class="reviews-section__description">
+              Pročitaj stvarna iskustva korisnica koje su pronašle prirodan ten bez sunca, solarijuma i narandžastog tona.
+            </p>
+          </div>
+          <div class="reviews-carousel">
+            <div
+              class="reviews-carousel__viewport"
+              id="reviews-carousel-viewport"
+            >
+              <div class="reviews-carousel__track">
+                <article class="reviews-carousel__card">
+                  <p> Ja ne zma kako da opisem ljudima koliko 
+                    je ovo dobar prizovd, i koliko je lak za 
+                    nanosenje, i napravicete sebi fleke samo
+                    ako ste jako veliki umetnik :d Tekstura
+                    pene je takva da se jako lepo razmazuje
+                    po kozi i ako se lepo utrlja ne moze se 
+                    napraviti problem. Takodje, rukavica je 
+                    jako bitna kao korak u procesu, i nju 
+                    preporucujem, jako se lako pere, i kada je 
+                    jadnom kupiti mirni ste. Imam i vodicu za 
+                    lice, takodje sve pohvale. Ne bih menjala 
+                    nista, i preporucujem svim svojim 
+                    skepticnim drugaricama, i nema greske ;D
+                  </p>
+                  
+                  <div class="review-card__author">
+                    <span aria-hidden="true">+</span>
+                  <p>
+                    Andrej Peder
+                  </p>
+                  </div>
+
+                  <div class="review-card__product">
+    <img
+      src="assets/images/Produkt-1.png"
+      alt="Self Tanning Mousse Dark"
+    >
+
+    <a href="#">
+      Self Tanning Mousse Dark
+    </a>
+  </div>
+</article>
+                <article class="reviews-carousel__card reviews-carousel__card--video">
+                  <video
+                    class="review-video-card__media"
+                    playsinline
+                    preload="metadata"
+                    poster="assets/images/image 8.png"
+                  >
+                    <source
+                      src="https://videos.pexels.com/video-files/8995595/8995595-uhd_2160_3840_25fps.mp4"
+                      type="video/mp4"
+                    >
+                  </video>
+
+                  <button
+                    class="review-video-card__play"
+                    type="button"
+                    data-review-video-play
+                    aria-label="Pusti video komentar"
+                  >
+                    ▶
+                  </button>
+                </article>
+                <article class="reviews-carousel__card">
+                  <p> Ja ne zma kako da opisem ljudima koliko 
+                    je ovo dobar prizovd, i koliko je lak za 
+                    nanosenje, i napravicete sebi fleke samo
+                    ako ste jako veliki umetnik :d Tekstura
+                    pene je takva da se jako lepo razmazuje
+                    po kozi i ako se lepo utrlja ne moze se 
+                    napraviti problem. Takodje, rukavica je 
+                    jako bitna kao korak u procesu, i nju 
+                    preporucujem, jako se lako pere, i kada je 
+                    jadnom kupiti mirni ste. Imam i vodicu za 
+                    lice, takodje sve pohvale. Ne bih menjala 
+                    nista, i preporucujem svim svojim 
+                    skepticnim drugaricama, i nema greske ;D
+                  </p>
+
+                  <div class="review-card__author">
+                    <span aria-hidden="true">+</span>
+                    <p>Andrej Peder</p>
+                  </div>
+
+                  <div class="review-card__product">
+                    <img
+                      src="assets/images/Produkt-1.png"
+                      alt="Self Tanning Mousse Dark"
+                    >
+
+                    <a href="#">Self Tanning Mousse Dark</a>
+                  </div>
+                </article>
+                <article class="reviews-carousel__card">
+                  <p> Ja ne zma kako da opisem ljudima koliko 
+                    je ovo dobar prizovd, i koliko je lak za 
+                    nanosenje, i napravicete sebi fleke samo
+                    ako ste jako veliki umetnik :d Tekstura
+                    pene je takva da se jako lepo razmazuje
+                    po kozi i ako se lepo utrlja ne moze se 
+                    napraviti problem. Takodje, rukavica je 
+                    jako bitna kao korak u procesu, i nju 
+                    preporucujem, jako se lako pere, i kada je 
+                    jadnom kupiti mirni ste. Imam i vodicu za 
+                    lice, takodje sve pohvale. Ne bih menjala 
+                    nista, i preporucujem svim svojim 
+                    skepticnim drugaricama, i nema greske ;D
+                  </p>
+
+                  <div class="review-card__author">
+                    <span aria-hidden="true">+</span>
+                    <p>Andrej Peder</p>
+                  </div>
+
+                  <div class="review-card__product">
+                    <img
+                      src="assets/images/Produkt-1.png"
+                      alt="Self Tanning Mousse Dark"
+                    >
+
+                    <a href="#">Self Tanning Mousse Dark</a>
+                  </div>
+                </article>
+                <article class="reviews-carousel__card">
+                  <p> Ja ne zma kako da opisem ljudima koliko 
+                    je ovo dobar prizovd, i koliko je lak za 
+                    nanosenje, i napravicete sebi fleke samo
+                    ako ste jako veliki umetnik :d Tekstura
+                    pene je takva da se jako lepo razmazuje
+                    po kozi i ako se lepo utrlja ne moze se 
+                    napraviti problem. Takodje, rukavica je 
+                    jako bitna kao korak u procesu, i nju 
+                    preporucujem, jako se lako pere, i kada je 
+                    jadnom kupiti mirni ste. Imam i vodicu za 
+                    lice, takodje sve pohvale. Ne bih menjala 
+                    nista, i preporucujem svim svojim 
+                    skepticnim drugaricama, i nema greske ;D
+                  </p>
+
+                  <div class="review-card__author">
+                    <span aria-hidden="true">+</span>
+                    <p>Andrej Peder</p>
+                  </div>
+
+                  <div class="review-card__product">
+                    <img
+                      src="assets/images/Produkt-1.png"
+                      alt="Self Tanning Mousse Dark"
+                    >
+
+                    <a href="#">Self Tanning Mousse Dark</a>
+                  </div>
+                </article>
+                <article class="reviews-carousel__card">
+                  <p> Ja ne zma kako da opisem ljudima koliko 
+                    je ovo dobar prizovd, i koliko je lak za 
+                    nanosenje, i napravicete sebi fleke samo
+                    ako ste jako veliki umetnik :d Tekstura
+                    pene je takva da se jako lepo razmazuje
+                    po kozi i ako se lepo utrlja ne moze se 
+                    napraviti problem. Takodje, rukavica je 
+                    jako bitna kao korak u procesu, i nju 
+                    preporucujem, jako se lako pere, i kada je 
+                    jadnom kupiti mirni ste. Imam i vodicu za 
+                    lice, takodje sve pohvale. Ne bih menjala 
+                    nista, i preporucujem svim svojim 
+                    skepticnim drugaricama, i nema greske ;D
+                  </p>
+
+                  <div class="review-card__author">
+                    <span aria-hidden="true">+</span>
+                    <p>Andrej Peder</p>
+                  </div>
+
+                  <div class="review-card__product">
+                    <img
+                      src="assets/images/Produkt-1.png"
+                      alt="Self Tanning Mousse Dark"
+                    >
+
+                    <a href="#">Self Tanning Mousse Dark</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="reviews-carousel__controls">
+              <div class="reviews-carousel__dots">
+                <button class="reviews-carousel__dot reviews-carousel__dot--active" type="button" data-reviews-page="0" aria-label="Prvi komentar"></button>
+                <button class="reviews-carousel__dot" type="button" data-reviews-page="1" aria-label="Drugi komentar"></button>
+                <button class="reviews-carousel__dot" type="button" data-reviews-page="2" aria-label="Treći komentar"></button>
+                <button class="reviews-carousel__dot" type="button" data-reviews-page="3" aria-label="Četvrti komentar"></button>
+                <button class="reviews-carousel__dot" type="button" data-reviews-page="4" aria-label="Peti komentar"></button>
+                <button class="reviews-carousel__dot" type="button" data-reviews-page="5" aria-label="Šesti komentar"></button>
+              </div>
+
+              <div class="reviews-carousel__arrows">
+                <button class="reviews-carousel__arrow" type="button" data-reviews-direction="previous" aria-label="Prikaži prethodne komentare">←</button>
+                <button class="reviews-carousel__arrow" type="button" data-reviews-direction="next" aria-label="Prikaži sledeće komentare">→</button>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      <section class="product-announcement" aria-label="Pogodnosti kupovine">
+        <div class="product-announcement__ticker">
+          <div class="product-announcement__track">
+            <div class="product-announcement__content">
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Plant.png"
+                  alt=""
+                >
+
+                <span>Prirodni sastojci</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Rabbit.png"
+                  alt=""
+                >
+
+                <span>Cruelty-free</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/Package.png"
+                  alt=""
+                >
+
+                <span>Besplatna dostava za porudžbine preko 4.000 RSD</span>
+              </p>
+
+              <p class="product-announcement__item">
+                <img
+                  class="product-announcement__icon"
+                  src="assets/icons/HandCoins.png"
+                  alt=""
+                >
+
+                <span>Plaćanje pouzećem</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="faq-section__content">
+          <h2 class="faq-section__title" id="faq-title">
+            Najčešće postavljena pitanja
+          </h2>
+
+          <div class="faq-section__list">
+            <details class="faq-section__item" open>
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-section__item">
+              <summary class="faq-section__question">
+                Da li nude&amp;rude pena ostavlja narandzaste tonove?
+              </summary>
+
+              <div class="faq-section__answer">
+                <p>Ne -- formula je posebno razvijena da izbegne narandzaste i crvenkaste podtonove. Dobijas cokoladnu,
+                  prirodnu preplanulost bez obzira na ton koze.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" aria-labelledby="cta-title">
+        <div class="cta-section__content">
+          <div class="cta-section__copy">
+            <h2 class="cta-section__title" id="cta-title">
+              Spremna da pokažeš svoju tamnu stranu?
+            </h2>
+
+            <a class="cta-section__button" href="#bestselleri">
+              Pogledaj proizvode
+            </a>
+
+            <div class="cta-section__benefits">
+              <p class="cta-section__benefit">
+                <img src="assets/icons/Truck.png" alt="">
+                <span>Brza dostava</span>
+              </p>
+
+              <p class="cta-section__benefit">
+                <img src="assets/icons/HandCoins.png" alt="">
+                <span>Sigurno plaćanje</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="cta-section__media">
+            <img
+              class="cta-section__image"
+              src="assets/images/Hero Image (1).png"
+              alt="Nude and Rude proizvod na crnoj cipeli"
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="community-footer" aria-labelledby="community-title">
+        <div class="community-footer__top">
+          <div class="community-footer__content">
+            <div class="community-footer__copy">
+              <h2 class="community-footer__title" id="community-title">
+                Pridruži se glow zajednici
+              </h2>
+
+              <p class="community-footer__description">
+                Prijavi se za 10% popusta na prvu porudžbinu i ekskluzivne ponude.
+              </p>
+            </div>
+
+            <form class="community-footer__form">
+              <label class="sr-only" for="community-email">
+                Tvoj email
+              </label>
+
+              <input
+                class="community-footer__input"
+                id="community-email"
+                type="email"
+                placeholder="Tvoj email"
+              >
+
+              <button class="community-footer__button" type="button">
+                Prijavi se
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="community-footer__body">
+          <div class="community-footer__brand">
+            <p class="community-footer__about">
+              Profesionalna linija za samopotamnjivanje, napravljena da tvoja preplanulost izgleda prirodno — bez mrlja i narandžastih tonova.
+            </p>
+
+            <div class="community-footer__socials">
+              <a
+                class="community-footer__social-link"
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <img src="assets/icons/2023_Facebook_icon 1.png" alt="">
+              </a>
+
+              <a
+                class="community-footer__social-link"
+                href="https://www.instagram.com/TVOJ-PROFIL"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img src="assets/icons/2023_Facebook_icon 2.png" alt="">
+              </a>
+            </div>
+          </div>
+
+          <nav class="community-footer__links" aria-label="Footer navigacija">
+            <div class="community-footer__link-column">
+              <h3 class="community-footer__link-title">Kupovina</h3>
+
+              <a class="community-footer__link" href="#hero">Svi proizvodi</a>
+              <a class="community-footer__link" href="#hero">Samopotamnjivanje</a>
+              <a class="community-footer__link" href="#hero">Nega &amp; Glow</a>
+              <a class="community-footer__link" href="#hero">Kompleti</a>
+              <a class="community-footer__link" href="#hero">Dodaci</a>
+            </div>
+
+            <div class="community-footer__link-column">
+              <h3 class="community-footer__link-title">Pomoć</h3>
+
+              <a class="community-footer__link" href="#hero">Česta pitanja</a>
+              <a class="community-footer__link" href="#hero">Dostava i plaćanje</a>
+              <a class="community-footer__link" href="#hero">Povraćaj i reklamacije</a>
+              <a class="community-footer__link" href="#hero">Kako se koristi</a>
+            </div>
+
+            <div class="community-footer__link-column">
+              <h3 class="community-footer__link-title">Kontakt</h3>
+
+                <a class="community-footer__link" href="#hero">
+                podrska@nudeandrude.rs 
+                </a>
+
+                <span class="community-footer__link">
+                  Pon-Pet, 9-17h
+                </span>
+
+                <a class="community-footer__link" href="#hero">
+                  O nama
+                </a>
+            </div>
+          </nav>
+        </div>
+
+        <p class="community-footer__wordmark" aria-label="nude and rude">
+          nude&amp;rude
+        </p>
+
+        <div class="community-footer__bottom">
+          <p class="community-footer__copyright">
+            © 2026 nude&amp;rude. Sva prava zadržana.
+          </p>
+
+          <div class="community-footer__bottom-right">
+            <div class="community-footer__socials community-footer__socials--mobile">
+              <a
+                class="community-footer__social-link"
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <img src="assets/icons/2023_Facebook_icon 1.png" alt="">
+              </a>
+
+              <a
+                class="community-footer__social-link"
+                href="https://www.instagram.com/TVOJ-PROFIL"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <img src="assets/icons/2023_Facebook_icon 2.png" alt="">
+              </a>
+            </div>
+
+            <div class="community-footer__payments" aria-label="Načini plaćanja">
+              <span class="community-footer__payment-card community-footer__payment-card--mastercard">
+                Mastercard
+              </span>
+              <span class="community-footer__payment-card community-footer__payment-card--visa">
+                VISA
+              </span>
+              <span class="community-footer__payment-card community-footer__payment-card--dina">
+                DinaCard
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
